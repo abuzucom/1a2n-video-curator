@@ -37,14 +37,20 @@ These omissions do not remove an applicable policy rule or enforcement gate.
 
 ## Foucault integration
 
-This repository integrates the `abuzucom/foucault` PR security review pipeline:
-- `AUDIT.md` is adopted verbatim and loaded by CI workflows.
-- `security-review-pr.yml`, `security-review.yml`, and
-  `immutable-conflict-check.yml` implement the PR review gate.
+`security-review-pr.yml` runs the foucault reviewer from
+`abuzucom/agents-personas`. The caller comes from `abuzucom/agents` commit
+`799053968e3f37ccd11ac1cfc51c43b3b1aed312`. The pinned reviewer commit
+supplies the policy, the engine, and the model adapter.
+
+`immutable-conflict-check.yml` and `scripts/check_compliance_tree.py` scan each
+pull request tree before the review.
+
+No workflow calls these earlier review files:
+- `security-review.yml`
+- `AUDIT.md`
 - `ci/build_pr_case.py`, `ci/call_model.py`, `ci/run_model_command.py`, and
-  `ci/model_providers.json` support the model-based review.
-- `scripts/check_compliance_tree.py` and `scripts/check_pr_review_response.py`
-  support immutable tree scanning and response validation.
+  `ci/model_providers.json`
+- `scripts/check_pr_review_response.py`
 
 ## Drift review
 

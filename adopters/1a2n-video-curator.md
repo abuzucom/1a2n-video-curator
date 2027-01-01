@@ -13,14 +13,18 @@
 - **Tests:** Complete test suite under `tests/` with `scripts/run_tests.py`
   runner and hook-coverage tooling.
 
+## abuzucom/agents-personas adoption
+
+- **Pinned commit:** `4b2624956d78c5bdbc9c3c9671e514bb90273bb6`, version 1.20.8.
+- **Workflow:** `security-review-pr.yml` calls the foucault security review.
+- **Requirements:** The review needs the `OLLAMA_API_KEY` GitHub Actions secret.
+
 ## abuzucom/foucault adoption
 
 - **Pinned commit:** `551a8000a33ba1955d5e9ed79c9f08daacc4ae99`
-- **AUDIT.md:** Adopted verbatim and loaded by CI workflows.
-- **Workflows:** `security-review-pr.yml`, `security-review.yml`,
-  `immutable-conflict-check.yml` implement the PR security review pipeline.
-- **Supporting scripts:** `ci/build_pr_case.py`, `ci/call_model.py`,
-  `ci/run_model_command.py`, `ci/model_providers.json`,
-  `scripts/check_compliance_tree.py`, `scripts/check_pr_review_response.py`.
-- **Requirements:** `OLLAMA_API_KEY` (or equivalent model provider key) must
-  be set as a GitHub Actions secret for the security review to run.
+- **Status:** GitHub no longer finds the source repository.
+  `abuzucom/agents-personas` holds the archive and the successor.
+- **Kept files:** `AUDIT.md`, `security-review.yml`, the `ci/` adapter, and
+  `scripts/check_pr_review_response.py` remain. No workflow calls them.
+- **Active files:** `immutable-conflict-check.yml` and
+  `scripts/check_compliance_tree.py` still scan each pull request.
