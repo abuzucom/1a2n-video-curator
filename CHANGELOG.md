@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.8] (2027-01-01)
+
+### Fixed
+
+- Restored the pull request security review. The review loaded its policy
+  from `abuzucom/foucault`. GitHub no longer finds that repository. The caller
+  now runs the foucault reviewer in `abuzucom/agents-personas` 1.20.8 at
+  commit `4b2624956d78c5bdbc9c3c9671e514bb90273bb6`.
+- The check name changes from `security-review` to `foucault / security`. A
+  NEEDS-HUMAN verdict now warns. A BLOCK verdict still fails the check.
+
 ## [1.3.7] (2027-01-01)
 
 ### Changed
