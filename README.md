@@ -73,7 +73,7 @@ does not carry across runs.
 
 ## Contributing
 
-Every repository action requires an active-user request. Do not run Git commands before consent.
+Every repository action requires an active human request. Do not run Git commands before consent.
 Use `scripts/read_git_state.py` for state checks.
 
 ## License

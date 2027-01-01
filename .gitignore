@@ -1,6 +1,7 @@
 # Local tooling / editor
 .claude/*
 !.claude/settings.json
+!.claude/skills/
 .vscode/
 .idea/
 
@@ -20,3 +21,9 @@ __pycache__/
 # Curation state (lives in the video folder, but never commit it by accident)
 .video-curator-progress.json
 _rejected/
+
+# Local zones of the agents gate set. They never belong in commits.
+.gate-staging/
+.comment-drafts/
+.scratch/
+.worktrees/

@@ -1,6 +1,6 @@
 {
   "name": "video-curator",
-  "version": "1.3.9",
+  "version": "1.4.0",
   "description": "Local zero-dependency web app for triaging a folder of videos: plays them shuffled, Keep moves the file to a _keep subfolder, Reject moves it to a _rejected subfolder.",
   "main": "server.js",
   "scripts": {
