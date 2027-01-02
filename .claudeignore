@@ -1,7 +1,5 @@
-.git/
 node_modules/
-_rejected/
-.video-curator-progress.json
+.git/
 dist/
 .next/
 *.lock
@@ -10,7 +8,6 @@ coverage/
 .env*
 !.env.example
 __pycache__/
-.foucault/
 
 # Ignore duplicate rule copies for other tools
 .cursorrules
@@ -20,3 +17,8 @@ __pycache__/
 .github/copilot-instructions.md
 GEMINI.md
 CONVENTIONS.md
+
+# Local entries
+_rejected/
+.video-curator-progress.json
+.foucault/
