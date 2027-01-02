@@ -71,6 +71,11 @@ does not carry across runs.
 - Offline execution: to prevent external network egress, the server validates localhost mappings directly via the local hosts file without querying remote DNS servers.
 - It shuts down a few seconds after you close the browser tab; a refresh keeps it alive.
 
+## Roadmap
+
+The roadmap lives in GitHub issues. The [task index](https://github.com/abuzucom/1a2n-video-curator/issues/29) shows
+which tasks can start now.
+
 ## Contributing
 
 Every repository action requires an active human request. Do not run Git commands before consent.
